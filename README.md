@@ -2,8 +2,8 @@
 
 Projeto prático de cibersegurança: simulação controlada de ataques de força
 bruta contra um ambiente deliberadamente vulnerável (Metasploitable 2 + DVWA),
-com documentação completa dos três cenários — FTP, formulário web e password
-spraying em SMB — e, como diferencial, as ferramentas defensivas para detectar
+com documentação completa dos três cenários FTP, formulário web e password
+spraying em SMB e, como diferencial, as ferramentas defensivas para detectar
 e prevenir exatamente esses ataques.
 
 ![Arquitetura do laboratório](images/arquitetura-lab.svg)
