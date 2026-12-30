@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-label="Arquitetura do laboratório: Kali Linux e Metasploitable 2 em rede host-only isolada">
+  <rect width="960" height="420" fill="#0f172a"/>
+  <text x="480" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#f8fafc">Laboratório isolado — Kali Linux x Metasploitable 2</text>
+  <text x="480" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#94a3b8">Rede host-only 192.168.56.0/24 · sem saída para a internet · apenas VMs próprias</text>
+
+  <rect x="70" y="130" width="300" height="190" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="220" y="168" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#38bdf8">Kali Linux</text>
+  <text x="220" y="196" text-anchor="middle" font-family="Consolas, monospace" font-size="15" fill="#e2e8f0">192.168.56.100</text>
+  <text x="220" y="232" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#cbd5e1">Medusa · Nmap · enum4linux</text>
+  <text x="220" y="258" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#cbd5e1">wordlists + scripts do projeto</text>
+  <text x="220" y="292" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94a3b8">máquina atacante (auditoria)</text>
+
+  <rect x="590" y="130" width="300" height="190" rx="14" fill="#1e293b" stroke="#f87171" stroke-width="2"/>
+  <text x="740" y="168" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f87171">Metasploitable 2 + DVWA</text>
+  <text x="740" y="196" text-anchor="middle" font-family="Consolas, monospace" font-size="15" fill="#e2e8f0">192.168.56.101</text>
+  <text x="740" y="232" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#cbd5e1">FTP 21 · HTTP/DVWA 80 · SMB 139/445</text>
+  <text x="740" y="258" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#cbd5e1">credenciais padrão de laboratório</text>
+  <text x="740" y="292" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94a3b8">alvo vulnerável intencional</text>
+
+  <line x1="370" y1="190" x2="590" y2="190" stroke="#facc15" stroke-width="3" marker-end="url(#seta)"/>
+  <text x="480" y="178" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#facc15">tentativas de login</text>
+  <line x1="590" y1="262" x2="370" y2="262" stroke="#4ade80" stroke-width="3" marker-end="url(#seta)"/>
+  <text x="480" y="288" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#4ade80">respostas e logs</text>
+
+  <defs>
+    <marker id="seta" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#e2e8f0"/>
+    </marker>
+  </defs>
+
+  <rect x="270" y="352" width="420" height="42" rx="10" fill="#111827" stroke="#475569"/>
+  <text x="480" y="379" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#e2e8f0">VirtualBox · adaptador Host-Only · snapshot antes dos testes</text>
+</svg>

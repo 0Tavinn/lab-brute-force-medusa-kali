@@ -1,0 +1,9 @@
+# Evidências geradas na execução real do laboratório (ficam locais)
+wordlists/gerada-lab.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
