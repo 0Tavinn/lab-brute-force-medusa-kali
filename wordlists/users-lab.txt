@@ -1,0 +1,7 @@
+msfadmin
+user
+postgres
+sys
+klog
+service
+admin
