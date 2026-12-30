@@ -1,0 +1,26 @@
+# Exemplo de mitigação com Fail2Ban (copiar para /etc/fail2ban/jail.local
+# em um servidor Linux real e ajustar os caminhos de log).
+# Ideia: poucas falhas em janela curta bloqueiam o IP por um período,
+# o que torna a força bruta lenta demais para valer a pena.
+
+[DEFAULT]
+bantime  = 1h
+findtime = 10m
+maxretry = 5
+backend  = systemd
+
+[sshd]
+enabled = true
+port    = ssh
+
+# FTP (vsftpd). Requer o filtro padrão "vsftpd" do Fail2Ban.
+[vsftpd]
+enabled = true
+port    = ftp
+logpath = /var/log/vsftpd.log
+maxretry = 5
+
+# Formulário web: requer um filtro próprio que reconheça a falha de login
+# no log da aplicação. Exemplo de regex para o filtro:
+#   failregex = ^<HOST> .* "POST /login .* 401
+# Combine com rate limiting na aplicação e CAPTCHA progressivo.
